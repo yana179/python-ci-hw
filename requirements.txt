@@ -1,0 +1,11 @@
+flask
+flask-sqlalchemy
+pytest
+factory-boy
+faker
+black
+flake8
+flake8-bugbear
+flake8-pie
+isort
+mypy
